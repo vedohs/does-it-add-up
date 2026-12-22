@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.hypothesis/
+runs/
+*.eval
+.DS_Store
+sources/data/
